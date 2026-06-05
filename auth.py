@@ -1,1 +1,1 @@
-import sqlite3`n`nconn = sqlite3.connect("users.db")`ncursor = conn.cursor()`n`ndef get_user(username):`n    query = f"SELECT * FROM users WHERE username='{username}'"`n    cursor.execute(query)`n    return cursor.fetchall()
+import sqlite3`n`ndef get_user(username):`n    conn = sqlite3.connect("users.db")`n    cursor = conn.cursor()`n    query = f"SELECT * FROM users WHERE username='{username}'"`n    cursor.execute(query)`n    return cursor.fetchall()
